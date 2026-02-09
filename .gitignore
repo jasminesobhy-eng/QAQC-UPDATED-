@@ -1,0 +1,41 @@
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+
+# Backup Files
+*.backup
+*.bak
+
+# Node Modules (if added later)
+node_modules/
+
+# Build Output (if added later)
+dist/
+build/
+
+# Environment Files
+.env
+.env.local
+
+# Screenshots (except the ones in screenshots folder)
+*.png
+*.jpg
+*.jpeg
+!screenshots/*.png
+!screenshots/*.jpg
+!screenshots/*.jpeg
